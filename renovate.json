@@ -18,6 +18,7 @@
     {
       "description": "Dependabot owns these ecosystems (one update bot per ecosystem)",
       "matchManagers": [
+        "github-actions",
         "pip_requirements",
         "pip-compile",
         "pip_setup",
